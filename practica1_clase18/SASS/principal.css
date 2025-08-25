@@ -82,32 +82,56 @@ main {
   text-transform: uppercase;
   text-align: center;
 }
+.primary .mi-boton {
+  background-color: #c4cec3;
+  color: #4a4e69;
+  border-radius: 30px;
+  border: none;
+  font-size: 1.2em;
+  font-weight: bold;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  padding: 12px 32px;
+  transition: background 0.3s, transform 0.2s;
+  position: fixed;
+}
+.primary .mi-boton:hover {
+  background-color: #000000;
+  transform: scale(1.05);
+}/*# sourceMappingURL=principal.css.map */
 
 @media (max-width: 992px) {
+
   .primary a {
     display: inline-block;
     padding: 15px;
   }
+ 
   body .bg {
     clip-path: polygon(0 0, 65% 0, 35% 100%, 0% 100%);
-  }
+    }
+
   main {
     display: grid;
-    grid-template-columns: 70%;
+    grid-template-columns: 70% ;
     grid-template-rows: 1fr 1fr;
-    grid-template-areas: "primary" "card";
+    grid-template-areas: "primary"
+                             "card";
     justify-content: center;
     align-items: center;
   }
+
   .card {
-    align-self: flex-end;
-    margin: 1em;
+      align-self: flex-end;
+      margin: 1em;
   }
+
   .primary h1 {
     font-size: 6em;
   }
+
   .primary {
     text-align: left;
     margin: 4em 0 0 4em;
   }
-}/*# sourceMappingURL=principal.css.map */
+
+}

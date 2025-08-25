@@ -25,4 +25,25 @@
     text-transform: uppercase;
     text-align: center;
   }
+
+  .mi-boton {
+    background-color: #c4cec3; // color de fondo personalizado
+    color: $dark;               // color de texto
+    border-radius: 30px;       // bordes redondeados
+    border: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    padding: 12px 32px;
+    transition: background 0.3s, transform 0.2s;
+    position: fixed;
+
+    &:hover {
+      background-color: #000000; // color al pasar el mouse
+      transform: scale(1.05);    // efecto de agrandar
+    }
+  }
+
+
 }
+
