@@ -19,3 +19,54 @@ body, html {
   z-index: -1;
 }
   }
+
+  //modo oscuro
+
+  body.dark-mode {
+  background-color: #181818;
+  background-image: none; // Quita la imagen en modo oscuro
+  color: #f6f9f9;
+
+  .bg {
+    background-color: #232323;
+  }
+
+  .card,
+  .primary,
+  .modal-content {
+    background-color: #232323;
+    color: #f6f9f9;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.5);
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .mi-boton {
+    background-color: #5e3370;
+    color: #fff;
+    border: none;
+  }
+
+  a {
+    color: #f6f9f9;
+    background-color: #333;
+    border-radius: 8px;
+    text-decoration: underline;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #e1cfff;
+    text-shadow: 0 2px 8px #000;
+  }
+
+  .modal-header,
+  .modal-footer {
+    background-color: #232323;
+    color: #f6f9f9;
+    border: none;
+  }
+
+  ul li strong {
+    color: #e1cfff;
+  }
+}
